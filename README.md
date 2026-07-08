@@ -1,4 +1,4 @@
-# Plate Number Detection App
+# Plate Number Detection 
 
 This project detects **car/motorbike license plates** from video using **YOLOv8-nano** for object detection and `fast_plate_ocr` for plate number recognition.  
 Built with **Streamlit** for interactive web UI.
