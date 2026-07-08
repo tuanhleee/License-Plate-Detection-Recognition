@@ -54,3 +54,7 @@ Copy and paste this link into the input box labeled "Link stream (.m3u8)" in the
 
 Make sure the YouTube video has high quality and is currently live or available.
 Otherwise, the extracted link may not work properly or may expire.
+
+## Démo
+
+[![Voir la démo](assets/demo-thumbnail.png)](assets/demo_plate_number.mp4)
