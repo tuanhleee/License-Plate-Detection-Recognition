@@ -57,4 +57,4 @@ Otherwise, the extracted link may not work properly or may expire.
 
 ## Démo
 
-[![Voir la démo](assets/demo-thumbnail.png)](assets/demo_plate_number.mp4)
+[![Voir la démo](assets/demo-thumbnail.png)](assets/demo_plate_number.mkv)
